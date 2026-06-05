@@ -1,0 +1,7 @@
+validation_test,computed_value,expected_or_limit,tolerance,passed,note
+yH2=0 gives Ap=1,0.0,0,1e-10,True,Definition check for Ap ratio.
+Z=1 and dZdp=0 reduces to ideal cT,0.0,0,1e-09,True,Real-gas interface degeneracy.
+FSI constraint/Psi=0 gives rigid wave speed,0.0,0,1e-09,True,Low-dimensional FSI degeneracy.
+alpha_HE=1 leaves Basquin risk as Ap^b,0.0,0,1e-12,True,Fatigue mapping check.
+DeltaK below threshold gives zero Paris damage,0.0,0,0.0,True,Threshold truncation check.
+Same pressure input with Ap=1 gives material-factor-only risk,0.0,0,1e-12,True,Relative risk controlled by Ap and alpha.

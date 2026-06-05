@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "HBNG transient-pressure and fatigue-risk screening toolkit"
+authors:
+  - family-names: Shu
+    given-names: Zhuoli
+version: 0.3.0
+date-released: 2026-06-05
+message: "If you use this screening toolkit, please cite the associated manuscript or repository release."
