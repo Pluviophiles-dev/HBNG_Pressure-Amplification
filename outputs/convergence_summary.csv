@@ -1,0 +1,9 @@
+test_type,metric_class,n_eval,frequency_grid_n,peak_to_peak_dp_pa,rms_dp_pa,basquin_damage_b5,relative_change_to_finest_peak,relative_change_to_finest_rms,relative_change_to_finest_damage,pass_pressure_convergence,damage_metric_sampling_sensitivity_flag,interpretation,max_Ap,mean_Ap
+time_n_eval,pressure_and_damage,300.0,,3797.3840469438583,1053.6194739225214,1.565920316066546e+24,0.0013537280546885855,0.0024385546718515005,0.09593202628847386,True,True,pressure-amplitude convergence,,
+time_n_eval,pressure_and_damage,600.0,,3801.544189903885,1053.6194739225205,1.6492613196761876e+24,0.00025968246792895666,0.0024385546718506124,0.04781595582984677,True,False,pressure-amplitude convergence,,
+time_n_eval,pressure_and_damage,1200.0,,3802.531640704721,1051.0564153903988,1.6971481306926375e+24,0.0,6.661338147750939e-15,0.020168998472593236,True,False,pressure-amplitude convergence,,
+time_n_eval,pressure_and_damage,2400.0,,3802.531640704721,1051.0564153903917,1.7320824999893277e+24,0.0,0.0,0.0,True,False,pressure-amplitude convergence,,
+frequency_grid,frequency_response,,100.0,,,,0.0,,,True,False,frequency-grid Ap convergence,1.367566231288592,1.0736456074730576
+frequency_grid,frequency_response,,200.0,,,,0.0,,,True,False,frequency-grid Ap convergence,1.367566231288592,1.0728363501756675
+frequency_grid,frequency_response,,400.0,,,,0.0,,,True,False,frequency-grid Ap convergence,1.367566231288592,1.0725042876245419
+frequency_grid,frequency_response,,800.0,,,,0.0,,,True,False,frequency-grid Ap convergence,1.367566231288592,1.0723541484040193

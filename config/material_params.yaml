@@ -1,0 +1,17 @@
+steel:
+  basquin_b_values: [3, 4, 5, 6, 8]
+  crack_depth_m_values: [0.0005, 0.001, 0.002, 0.004]
+  paris_m_values: [2.5, 3.0, 3.5, 4.0]
+  delta_k_threshold_mpa_sqrt_m_values: [2, 4, 6, 8]
+  geometry_factor_Y: 1.12
+  walker_lambda: 0.5
+  K_IC_mpa_sqrt_m: 80.0
+
+hydrogen_penalty:
+  model: power
+  k_linear: 0.15
+  k_saturation: 0.5
+  k_power: 0.15
+  p_ref_pa: 1000000
+  p0_pa: 3000000
+  exponent_n: 0.5

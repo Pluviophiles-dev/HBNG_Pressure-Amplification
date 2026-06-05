@@ -1,0 +1,2 @@
+source,n_samples,dt_s,peak_to_peak_pressure_pa,rms_pressure_pa,dominant_pressure_frequency_hz,rainflow_cycle_rows,damage_equivalent_pressure_range_pa_b5,notes
+synthetic_field_like_template,1440,60,74261.91737723816,19659.603251337547,1.1574074074074073e-05,97,77468.68945219618,Template only; not real station data.

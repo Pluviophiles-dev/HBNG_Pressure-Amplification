@@ -1,0 +1,34 @@
+pipeline:
+  length_m: 50000
+  diameter_m: 0.8
+  wall_thickness_m: 0.012
+  pressure_pa: 8000000
+  temperature_k: 293.15
+  darcy_f: 0.012
+  young_pa: 207000000000
+  poisson_ratio: 0.30
+  constraint_factor: 1.0
+
+load:
+  energy_flow_w: 1000000000
+  perturbation_fraction: 0.10
+  period_s: 21600
+  ramp_time_s: 1800
+  closure_time_s: 120
+
+simulation:
+  duration_s: 21600
+  n_eval: 600
+  nx: 41
+  monitor_fraction: 0.75
+
+real_gas:
+  z_model: ideal
+  table_path: config/sample_real_gas_table.csv
+  z0: 0.92
+  z_y_slope: 0.18
+  z_p_slope_per_mpa: 0.006
+
+friction:
+  friction_model: steady
+  brunone_k: 0.25

@@ -1,0 +1,4 @@
+y_h2,frequency_hz,mol_amp_pa,fft_amp_pa,relative_error,pass_10pct,note
+0.0,0.0003,1738.5455146660454,1737.88535529747,0.00037986358913899565,True,linear MOL validation at mid-band frequency; independent screening cross-check
+0.15,0.0003,1874.7382634670612,1874.2650777144045,0.00025246469044493125,True,linear MOL validation at mid-band frequency; independent screening cross-check
+0.3,0.0003,2031.6546960899236,2031.373159141702,0.0001385944019958174,True,linear MOL validation at mid-band frequency; independent screening cross-check

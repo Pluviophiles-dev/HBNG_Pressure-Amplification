@@ -1,0 +1,11 @@
+pressure_timeseries:
+  required_columns: [timestamp, pressure_MPa]
+  optional_columns: [temperature_C, flow_rate_Nm3h, station_state]
+  timestamp_timezone: user_supplied_or_local
+  recommended_sampling_seconds: 60
+composition:
+  required_columns: [component, mole_fraction]
+  components_examples: [CH4, C2H6, C3H8, N2, CO2, H2]
+notes:
+  - Replace template values with real field station data before validation claims.
+  - Pressure data should be checked for sensor outages, unit consistency, and station operating states.

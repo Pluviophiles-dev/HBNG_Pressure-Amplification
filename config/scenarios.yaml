@@ -1,0 +1,40 @@
+frequency_grid_hz:
+  min: 1.0e-5
+  max: 1.0e-2
+  n: 180
+
+y_h2_grid: [0.0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30]
+valve_closure_times_s: [20, 40, 80, 120, 240, 480, 900, 1800]
+synthetic_cases:
+  - sine
+  - ramp_down
+  - valve_closure
+  - daily_peak
+  - multi_frequency
+  - stochastic_colored
+
+scenarios:
+  sine:
+    case_id: Case A
+    label: Harmonic load
+    description: Single-frequency sinusoidal outlet energy demand.
+  ramp_down:
+    case_id: Case B
+    label: Ramp-down demand
+    description: Smooth power-plant ramp-down load.
+  valve_closure:
+    case_id: Case C
+    label: Valve closure
+    description: Smooth valve-closure screening load.
+  daily_peak:
+    case_id: Case D
+    label: Daily double-peak city-gas load
+    description: Synthetic morning/evening city-gas demand peaks.
+  multi_frequency:
+    case_id: Case E
+    label: Multi-frequency dispatch load
+    description: Superposition of several periodic dispatch components.
+  stochastic_colored:
+    case_id: Case F
+    label: Colored stochastic load
+    description: Reproducible colored-noise perturbation for robustness screening.
